@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": "1.31",
+ "version": "1.32",
  "language": "fr",
- "generatedAt": "2026-11-21T08:03:06Z",
+ "generatedAt": "2026-12-02T19:40:05Z",
  "terms": "https://spamgame.com/conditions-donnees-cartes",
  "elements": [
   {
@@ -576,8 +576,8 @@
   {
    "id": "tox.Bomba",
    "title": "Bomba",
-   "description": "Inflige 500 dégâts bruts à une carte adverse quand cette carte meurt",
-   "descriptionRich": "Inflige 500 dégâts bruts à une carte adverse quand cette carte meurt",
+   "description": "Inflige (100 + 50 × numéro du tour) dégâts bruts à une carte adverse quand cette carte meurt",
+   "descriptionRich": "Inflige (100 + 50 × numéro du tour) dégâts bruts à une carte adverse quand cette carte meurt",
    "tooltip": "passive",
    "rarity": "epic",
    "decoration": {
@@ -10280,7 +10280,7 @@
    "name": "Bleu-mange-cailloux",
    "element": "earth",
    "rarity": "epic",
-   "spamton": 4,
+   "spamton": 6,
    "hp": 500,
    "resistances": {
     "fire": 9,
@@ -10305,8 +10305,8 @@
     {
      "id": "Gobe-pierre",
      "name": "Gobe-pierre",
-     "effect": "Choix\nCible toutes les cartes adverses\nAttaque 30 Terre\n---------- ou ----------\nCible toutes les cartes adverses\nAttaque [10 à 70] Terre",
-     "effectRich": "{kw:choice}Choix{/kw}\nCible toutes les cartes adverses\nAttaque 30 {icon:earth} {el:earth}Terre{/el}\n---------- ou ----------\nCible toutes les cartes adverses\nAttaque [10 à 70] {icon:earth} {el:earth}Terre{/el}",
+     "effect": "Choix\nCible toutes les cartes adverses\nAttaque 40 Terre\n---------- ou ----------\nCible toutes les cartes adverses\nAttaque [20 à 60] Terre",
+     "effectRich": "{kw:choice}Choix{/kw}\nCible toutes les cartes adverses\nAttaque 40 {icon:earth} {el:earth}Terre{/el}\n---------- ou ----------\nCible toutes les cartes adverses\nAttaque [20 à 60] {icon:earth} {el:earth}Terre{/el}",
      "cooldown": 3,
      "elements": [
       "earth"
@@ -10329,16 +10329,16 @@
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 30,
-       "max": 30,
+       "min": 40,
+       "max": 40,
        "element": "earth",
        "chain": 1
       },
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 10,
-       "max": 70,
+       "min": 20,
+       "max": 60,
        "element": "earth",
        "chain": 2
       }
@@ -12715,7 +12715,7 @@
    "element": "earth",
    "rarity": "common",
    "spamton": 8,
-   "hp": 500,
+   "hp": 600,
    "resistances": {
     "fire": 5,
     "water": 5,
@@ -14268,7 +14268,7 @@
       "earth"
      ],
      "precision": 100,
-     "critChance": 1,
+     "critChance": 15,
      "critMultiplier": 2,
      "duration": 2,
      "uses": 0,
@@ -14457,30 +14457,44 @@
        "chain": 0
       }
      ]
-    }
-   ],
-   "skills": [
-    {
-     "id": "CoeurOmbre_C",
-     "name": "Cœur d'ombre",
-     "effect": "Bonus Ombre (+1) par tour de jeu",
-     "effectRich": "Bonus {icon:shadow} {el:shadow}Ombre{/el} (+1) par tour de jeu",
-     "rarity": "common",
-     "element": "shadow",
-     "value": 1,
-     "icon": "img/skills/tox_heart_shadow.webp"
     },
     {
-     "id": "CoeurLumiere_C",
-     "name": "Cœur de lumière",
-     "effect": "Bonus Lumière (+1) par tour de jeu",
-     "effectRich": "Bonus {icon:light} {el:light}Lumière{/el} (+1) par tour de jeu",
-     "rarity": "common",
-     "element": "light",
-     "value": 1,
-     "icon": "img/skills/tox_heart_light.webp"
+     "id": "sacrilege",
+     "name": "Sacrilege",
+     "effect": "Bonus Ombre (+2)\nBonus Lumière (+2)",
+     "effectRich": "Bonus {icon:shadow} {el:shadow}Ombre{/el} (+2)\nBonus {icon:light} {el:light}Lumière{/el} (+2)",
+     "cooldown": 2,
+     "elements": [
+      "shadow",
+      "light"
+     ],
+     "precision": 100,
+     "critChance": 0,
+     "critMultiplier": 2,
+     "duration": 0,
+     "uses": 0,
+     "cooldownResetChance": 0,
+     "actions": [
+      {
+       "effect": "AddAllPlayerAttack",
+       "kind": "other",
+       "min": 2,
+       "max": 2,
+       "element": "shadow",
+       "chain": 0
+      },
+      {
+       "effect": "AddAllPlayerAttack",
+       "kind": "other",
+       "min": 2,
+       "max": 2,
+       "element": "light",
+       "chain": 0
+      }
+     ]
     }
    ],
+   "skills": [],
    "talents": [
     {
      "slot": 1,
@@ -15964,7 +15978,7 @@
    "element": "water",
    "rarity": "epic",
    "spamton": 3,
-   "hp": 500,
+   "hp": 600,
    "resistances": {
     "fire": 8,
     "water": 9,
@@ -16189,7 +16203,7 @@
       "fire"
      ],
      "precision": 100,
-     "critChance": 1,
+     "critChance": 10,
      "critMultiplier": 5,
      "duration": 0,
      "uses": 0,
@@ -16323,12 +16337,12 @@
    "element": "fire",
    "rarity": "common",
    "spamton": 8,
-   "hp": 700,
+   "hp": 800,
    "resistances": {
     "fire": 7,
     "water": 8,
-    "earth": 7,
-    "nature": 8,
+    "earth": 15,
+    "nature": 15,
     "light": 8,
     "shadow": 10
    },
@@ -16762,7 +16776,7 @@
    "element": "water",
    "rarity": "common",
    "spamton": 9,
-   "hp": 600,
+   "hp": 650,
    "resistances": {
     "fire": 10,
     "water": 12,
@@ -16786,8 +16800,8 @@
     {
      "id": "Revitalisation",
      "name": "Revitalisation",
-     "effect": "Soigne 50 Eau\nDégâts critiques (+1)",
-     "effectRich": "Soigne 50 {icon:water} {el:water}Eau{/el}\n{kw:criticalDamage}Dégâts critiques{/kw} (+1)",
+     "effect": "Soigne 50 Eau\nDégâts critiques (+1)\nTaux critiques (+10%)",
+     "effectRich": "Soigne 50 {icon:water} {el:water}Eau{/el}\n{kw:criticalDamage}Dégâts critiques{/kw} (+1)\n{kw:critical}Taux critiques{/kw} (+10%)",
      "cooldown": 4,
      "elements": [
       "water"
@@ -16812,6 +16826,14 @@
        "kind": "other",
        "min": 1,
        "max": 1,
+       "element": null,
+       "chain": 0
+      },
+      {
+       "effect": "AddOppCardCriticChance",
+       "kind": "other",
+       "min": 10,
+       "max": 10,
        "element": null,
        "chain": 0
       }
@@ -18017,14 +18039,14 @@
    "element": "light",
    "rarity": "common",
    "spamton": 8,
-   "hp": 700,
+   "hp": 800,
    "resistances": {
     "fire": 5,
     "water": 5,
     "earth": 5,
     "nature": 5,
-    "light": 5,
-    "shadow": 5
+    "light": 15,
+    "shadow": 15
    },
    "artwork": {
     "file": "img/illustrations/1024/dragon_ciel.4ce53e42.webp",
@@ -20652,7 +20674,7 @@
    "element": "light",
    "rarity": "common",
    "spamton": 7,
-   "hp": 500,
+   "hp": 800,
    "resistances": {
     "fire": 5,
     "water": 5,
@@ -20710,8 +20732,8 @@
     {
      "id": "Barrière Florale",
      "name": "Barrière Florale",
-     "effect": "Applique Provocation au lanceur",
-     "effectRich": "Applique {kw:tox.Taunt}Provocation{/kw} au lanceur",
+     "effect": "Applique Provocation au lanceur\nDiminue les PV et les PV max du lanceur de (200)",
+     "effectRich": "Applique {kw:tox.Taunt}Provocation{/kw} au lanceur\nDiminue les PV et les PV max du lanceur de (200)",
      "cooldown": 1,
      "elements": [
       "light"
@@ -20728,6 +20750,14 @@
        "kind": "other",
        "min": 0,
        "max": 0,
+       "element": null,
+       "chain": 0
+      },
+      {
+       "effect": "AddCardHPMax",
+       "kind": "other",
+       "min": -200,
+       "max": -200,
        "element": null,
        "chain": 0
       },
@@ -21941,7 +21971,7 @@
    "element": "light",
    "rarity": "common",
    "spamton": 11,
-   "hp": 650,
+   "hp": 750,
    "resistances": {
     "fire": -18,
     "water": 7,
@@ -22521,8 +22551,8 @@
    "name": "Chimère Brasse-chair",
    "element": "water",
    "rarity": "rare",
-   "spamton": 5,
-   "hp": 525,
+   "spamton": 9,
+   "hp": 600,
    "resistances": {
     "fire": 5,
     "water": 5,
@@ -22704,8 +22734,8 @@
     {
      "id": "Onde de Tenebres",
      "name": "Onde de Ténèbres",
-     "effect": "Attaque 40 Ombre\nAttaque [+1 à +40] Lumière\nCritique du lanceur (+20)",
-     "effectRich": "Attaque 40 {icon:shadow} {el:shadow}Ombre{/el}\nAttaque [+1 à +40] {icon:light} {el:light}Lumière{/el}\n{kw:critical}Critique{/kw} du lanceur (+20)",
+     "effect": "Attaque 40 Ombre\nAttaque [+10 à +30] Lumière\nCritique du lanceur (+25)",
+     "effectRich": "Attaque 40 {icon:shadow} {el:shadow}Ombre{/el}\nAttaque [+10 à +30] {icon:light} {el:light}Lumière{/el}\n{kw:critical}Critique{/kw} du lanceur (+25)",
      "cooldown": 3,
      "elements": [
       "shadow",
@@ -22729,16 +22759,16 @@
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 1,
-       "max": 40,
+       "min": 10,
+       "max": 30,
        "element": "light",
        "chain": 0
       },
       {
        "effect": "AddCardCriticChance",
        "kind": "other",
-       "min": 20,
-       "max": 20,
+       "min": 25,
+       "max": 25,
        "element": null,
        "chain": 0
       }
@@ -22839,7 +22869,7 @@
    "element": "shadow",
    "rarity": "rare",
    "spamton": 4,
-   "hp": 450,
+   "hp": 500,
    "resistances": {
     "fire": 25,
     "water": 25,
@@ -22863,8 +22893,8 @@
     {
      "id": "Exploison",
      "name": "Exploison",
-     "effect": "Cible toutes les cartes adverses\nAttaque 10 Ombre",
-     "effectRich": "Cible toutes les cartes adverses\nAttaque 10 {icon:shadow} {el:shadow}Ombre{/el}",
+     "effect": "Cible toutes les cartes adverses\nAttaque 15 Ombre",
+     "effectRich": "Cible toutes les cartes adverses\nAttaque 15 {icon:shadow} {el:shadow}Ombre{/el}",
      "cooldown": 1,
      "elements": [
       "shadow"
@@ -22879,8 +22909,8 @@
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 10,
-       "max": 10,
+       "min": 15,
+       "max": 15,
        "element": "shadow",
        "chain": 0
       }
@@ -23066,7 +23096,7 @@
       "light"
      ],
      "precision": 100,
-     "critChance": 1,
+     "critChance": 15,
      "critMultiplier": 3,
      "duration": 0,
      "uses": 0,
@@ -24347,8 +24377,8 @@
     {
      "id": "Multi feuillage",
      "name": "Multi feuillage",
-     "effect": "Cible aléatoirement les cartes adverses\nAttaque 10 Nature\nAttaque 20 Nature\nAttaque 30 Nature\nAttaque 40 Nature",
-     "effectRich": "Cible {kw:random}aléatoirement{/kw} les cartes adverses\nAttaque 10 {icon:nature} {el:nature}Nature{/el}\nAttaque 20 {icon:nature} {el:nature}Nature{/el}\nAttaque 30 {icon:nature} {el:nature}Nature{/el}\nAttaque 40 {icon:nature} {el:nature}Nature{/el}",
+     "effect": "Cible aléatoirement les cartes adverses\nAttaque 20 Nature\nAttaque 20 Nature\nAttaque 40 Nature\nAttaque 40 Nature",
+     "effectRich": "Cible {kw:random}aléatoirement{/kw} les cartes adverses\nAttaque 20 {icon:nature} {el:nature}Nature{/el}\nAttaque 20 {icon:nature} {el:nature}Nature{/el}\nAttaque 40 {icon:nature} {el:nature}Nature{/el}\nAttaque 40 {icon:nature} {el:nature}Nature{/el}",
      "cooldown": 3,
      "elements": [
       "nature"
@@ -24363,8 +24393,8 @@
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 10,
-       "max": 10,
+       "min": 20,
+       "max": 20,
        "element": "nature",
        "chain": 0
       },
@@ -24379,8 +24409,8 @@
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 30,
-       "max": 30,
+       "min": 40,
+       "max": 40,
        "element": "nature",
        "chain": 2
       },
@@ -24945,7 +24975,7 @@
    "element": "water",
    "rarity": "common",
    "spamton": 5,
-   "hp": 650,
+   "hp": 700,
    "resistances": {
     "fire": 15,
     "water": 5,
@@ -24969,8 +24999,8 @@
     {
      "id": "Petite vague",
      "name": "Petite vague",
-     "effect": "Attaque 10 Eau\nAugmente sa génération de Spamtons de (+1)\nEcho (50%)",
-     "effectRich": "Attaque 10 {icon:water} {el:water}Eau{/el}\nAugmente sa génération de {kw:spamton}Spamtons{/kw} de (+1)\n{kw:echo}Echo{/kw} (50%)",
+     "effect": "Attaque 15 Eau\nAugmente sa génération de Spamtons de (+1)\nEcho (50%)",
+     "effectRich": "Attaque 15 {icon:water} {el:water}Eau{/el}\nAugmente sa génération de {kw:spamton}Spamtons{/kw} de (+1)\n{kw:echo}Echo{/kw} (50%)",
      "cooldown": 1,
      "elements": [
       "water"
@@ -24985,8 +25015,8 @@
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 10,
-       "max": 10,
+       "min": 15,
+       "max": 15,
        "element": "water",
        "chain": 0
       },
@@ -25759,11 +25789,11 @@
     {
      "id": "Bomba_E",
      "name": "Bomba",
-     "effect": "Inflige 500 dégâts bruts à une carte adverse quand cette carte meurt",
-     "effectRich": "Inflige 500 dégâts bruts à une carte adverse quand cette carte meurt",
+     "effect": "Inflige (100 + 50 × numéro du tour) dégâts bruts à une carte adverse quand cette carte meurt",
+     "effectRich": "Inflige (100 + 50 × numéro du tour) dégâts bruts à une carte adverse quand cette carte meurt",
      "rarity": "epic",
      "element": null,
-     "value": 500,
+     "value": 100,
      "icon": "img/skills/tox_bomba.webp"
     }
    ],
@@ -26709,7 +26739,7 @@
    "element": "shadow",
    "rarity": "common",
    "spamton": 9,
-   "hp": 800,
+   "hp": 900,
    "resistances": {
     "fire": 17,
     "water": 16,
@@ -26769,13 +26799,13 @@
      "icon": "img/skills/tox_avenger.webp"
     },
     {
-     "id": "Poison_E",
+     "id": "Poison_R",
      "name": "Poison",
-     "effect": "Inflige des dégâts égaux à 6% des PV max de la cible au début de chacun de ses tours, pendant 3 tours.",
-     "effectRich": "Inflige des dégâts égaux à 6% des PV max de la cible au début de chacun de ses tours, pendant 3 tours.",
-     "rarity": "epic",
+     "effect": "Inflige des dégâts égaux à 3% des PV max de la cible au début de chacun de ses tours, pendant 3 tours.",
+     "effectRich": "Inflige des dégâts égaux à 3% des PV max de la cible au début de chacun de ses tours, pendant 3 tours.",
+     "rarity": "rare",
      "element": null,
-     "value": 6,
+     "value": 3,
      "icon": "img/skills/tox_poison.webp"
     }
    ],
@@ -27031,12 +27061,12 @@
    "element": "fire",
    "rarity": "common",
    "spamton": 7,
-   "hp": 900,
+   "hp": 750,
    "resistances": {
     "fire": 10,
-    "water": 10,
+    "water": 0,
     "earth": 10,
-    "nature": 10,
+    "nature": 0,
     "light": 10,
     "shadow": -20
    },
@@ -27185,7 +27215,7 @@
    "element": "water",
    "rarity": "common",
    "spamton": 7,
-   "hp": 500,
+   "hp": 800,
    "resistances": {
     "fire": 5,
     "water": 5,
@@ -27243,8 +27273,8 @@
     {
      "id": "Barrière Florale",
      "name": "Barrière Florale",
-     "effect": "Applique Provocation au lanceur",
-     "effectRich": "Applique {kw:tox.Taunt}Provocation{/kw} au lanceur",
+     "effect": "Applique Provocation au lanceur\nDiminue les PV et les PV max du lanceur de (200)",
+     "effectRich": "Applique {kw:tox.Taunt}Provocation{/kw} au lanceur\nDiminue les PV et les PV max du lanceur de (200)",
      "cooldown": 1,
      "elements": [
       "light"
@@ -27261,6 +27291,14 @@
        "kind": "other",
        "min": 0,
        "max": 0,
+       "element": null,
+       "chain": 0
+      },
+      {
+       "effect": "AddCardHPMax",
+       "kind": "other",
+       "min": -200,
+       "max": -200,
        "element": null,
        "chain": 0
       },
@@ -27434,8 +27472,8 @@
     {
      "id": "Amitie",
      "name": "Amitié",
-     "effect": "Bonus Terre (+10)\nBonus Nature (+10)",
-     "effectRich": "Bonus {icon:earth} {el:earth}Terre{/el} (+10)\nBonus {icon:nature} {el:nature}Nature{/el} (+10)",
+     "effect": "Bonus Terre (+12)\nBonus Nature (+12)",
+     "effectRich": "Bonus {icon:earth} {el:earth}Terre{/el} (+12)\nBonus {icon:nature} {el:nature}Nature{/el} (+12)",
      "cooldown": 8,
      "elements": [
       "nature",
@@ -27451,16 +27489,16 @@
       {
        "effect": "AddAllPlayerAttack",
        "kind": "other",
-       "min": 10,
-       "max": 10,
+       "min": 12,
+       "max": 12,
        "element": "earth",
        "chain": 0
       },
       {
        "effect": "AddAllPlayerAttack",
        "kind": "other",
-       "min": 10,
-       "max": 10,
+       "min": 12,
+       "max": 12,
        "element": "nature",
        "chain": 0
       }
@@ -27803,10 +27841,10 @@
    "spamton": 6,
    "hp": 450,
    "resistances": {
-    "fire": 7,
-    "water": 10,
-    "earth": 5,
-    "nature": 4,
+    "fire": 0,
+    "water": 0,
+    "earth": 0,
+    "nature": 0,
     "light": 0,
     "shadow": 0
    },
@@ -29084,7 +29122,7 @@
   },
   {
    "id": "a38bb46d-fb5b-4ae1-9efa-684d5aa3f393",
-   "slug": "lombre_du_blanc",
+   "slug": "zafren",
    "number": 144,
    "name": "Zafren",
    "element": "light",
@@ -29100,9 +29138,9 @@
     "shadow": 15
    },
    "artwork": {
-    "file": "img/illustrations/1024/lombre_du_blanc.f94bc9a8.webp",
-    "small": "img/illustrations/512/lombre_du_blanc.f94bc9a8.webp",
-    "tiny": "img/illustrations/128/lombre_du_blanc.f94bc9a8.webp",
+    "file": "img/illustrations/1024/zafren.f94bc9a8.webp",
+    "small": "img/illustrations/512/zafren.f94bc9a8.webp",
+    "tiny": "img/illustrations/128/zafren.f94bc9a8.webp",
     "width": 716,
     "height": 1024,
     "artist": {
@@ -29114,8 +29152,8 @@
     {
      "id": "rayon_lunaire",
      "name": "Rayon Lunaire",
-     "effect": "[Coût 10 Ombre]\nAttaque 90 Lumière",
-     "effectRich": "[{kw:cost}Coût{/kw} 10 {icon:shadow} {el:shadow}Ombre{/el}]\nAttaque 90 {icon:light} {el:light}Lumière{/el}",
+     "effect": "[Coût 8 Ombre]\nAttaque 75 Lumière",
+     "effectRich": "[{kw:cost}Coût{/kw} 8 {icon:shadow} {el:shadow}Ombre{/el}]\nAttaque 75 {icon:light} {el:light}Lumière{/el}",
      "cooldown": 1,
      "elements": [
       "light"
@@ -29130,8 +29168,8 @@
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 90,
-       "max": 90,
+       "min": 75,
+       "max": 75,
        "element": "light",
        "chain": 0
       }
@@ -29228,8 +29266,8 @@
    "name": "Keria l'ensorcelée",
    "element": "fire",
    "rarity": "epic",
-   "spamton": 10,
-   "hp": 800,
+   "spamton": 8,
+   "hp": 750,
    "resistances": {
     "fire": 7,
     "water": 7,
@@ -29253,8 +29291,8 @@
     {
      "id": "Oriflamme",
      "name": "Oriflamme",
-     "effect": "Attaque 5 Feu\nAttaque 5 Feu\nAttaque 5 Feu\nAttaque 5 Feu\nAttaque 5 Feu",
-     "effectRich": "Attaque 5 {icon:fire} {el:fire}Feu{/el}\nAttaque 5 {icon:fire} {el:fire}Feu{/el}\nAttaque 5 {icon:fire} {el:fire}Feu{/el}\nAttaque 5 {icon:fire} {el:fire}Feu{/el}\nAttaque 5 {icon:fire} {el:fire}Feu{/el}",
+     "effect": "Attaque 5 Feu\nAttaque 5 Feu\nCritique de toutes les cartes du terrain (+2%)",
+     "effectRich": "Attaque 5 {icon:fire} {el:fire}Feu{/el}\nAttaque 5 {icon:fire} {el:fire}Feu{/el}\n{kw:critical}Critique{/kw} de toutes les cartes du terrain (+2%)",
      "cooldown": 1,
      "elements": [
       "fire"
@@ -29283,62 +29321,120 @@
        "chain": 0
       },
       {
-       "effect": "damage",
-       "kind": "damage",
-       "min": 5,
-       "max": 5,
-       "element": "fire",
-       "chain": 0
+       "effect": "AddAllPlayerCritick",
+       "kind": "other",
+       "min": 2,
+       "max": 2,
+       "element": null,
+       "chain": 1
       },
       {
-       "effect": "damage",
-       "kind": "damage",
-       "min": 5,
-       "max": 5,
-       "element": "fire",
-       "chain": 0
-      },
-      {
-       "effect": "damage",
-       "kind": "damage",
-       "min": 5,
-       "max": 5,
-       "element": "fire",
-       "chain": 0
+       "effect": "AddAllOpponentCritick",
+       "kind": "other",
+       "min": 2,
+       "max": 2,
+       "element": null,
+       "chain": 1
       }
      ]
     },
     {
-     "id": "Embrasement critique",
-     "name": "Embrasement critique",
-     "effect": "Critique de toutes les cartes du terrain (+5%)",
-     "effectRich": "{kw:critical}Critique{/kw} de toutes les cartes du terrain (+5%)",
+     "id": "Oriflamme_2",
+     "name": "Oriflamme",
+     "effect": "Attaque 5 Feu\nAttaque 5 Feu\nCritique de toutes les cartes du terrain (+2%)",
+     "effectRich": "Attaque 5 {icon:fire} {el:fire}Feu{/el}\nAttaque 5 {icon:fire} {el:fire}Feu{/el}\n{kw:critical}Critique{/kw} de toutes les cartes du terrain (+2%)",
      "cooldown": 1,
      "elements": [
       "fire"
      ],
-     "precision": 100,
-     "critChance": 0,
-     "critMultiplier": 2,
+     "precision": 75,
+     "critChance": 25,
+     "critMultiplier": 3,
      "duration": 0,
      "uses": 0,
      "cooldownResetChance": 0,
      "actions": [
       {
-       "effect": "AddAllPlayerCritick",
-       "kind": "other",
+       "effect": "damage",
+       "kind": "damage",
        "min": 5,
        "max": 5,
-       "element": null,
+       "element": "fire",
        "chain": 0
+      },
+      {
+       "effect": "damage",
+       "kind": "damage",
+       "min": 5,
+       "max": 5,
+       "element": "fire",
+       "chain": 0
+      },
+      {
+       "effect": "AddAllPlayerCritick",
+       "kind": "other",
+       "min": 2,
+       "max": 2,
+       "element": null,
+       "chain": 1
       },
       {
        "effect": "AddAllOpponentCritick",
        "kind": "other",
+       "min": 2,
+       "max": 2,
+       "element": null,
+       "chain": 1
+      }
+     ]
+    },
+    {
+     "id": "Oriflamme_3",
+     "name": "Oriflamme",
+     "effect": "Attaque 5 Feu\nAttaque 5 Feu\nCritique de toutes les cartes du terrain (+2%)",
+     "effectRich": "Attaque 5 {icon:fire} {el:fire}Feu{/el}\nAttaque 5 {icon:fire} {el:fire}Feu{/el}\n{kw:critical}Critique{/kw} de toutes les cartes du terrain (+2%)",
+     "cooldown": 1,
+     "elements": [
+      "fire"
+     ],
+     "precision": 75,
+     "critChance": 25,
+     "critMultiplier": 3,
+     "duration": 0,
+     "uses": 0,
+     "cooldownResetChance": 0,
+     "actions": [
+      {
+       "effect": "damage",
+       "kind": "damage",
        "min": 5,
        "max": 5,
-       "element": null,
+       "element": "fire",
        "chain": 0
+      },
+      {
+       "effect": "damage",
+       "kind": "damage",
+       "min": 5,
+       "max": 5,
+       "element": "fire",
+       "chain": 0
+      },
+      {
+       "effect": "AddAllPlayerCritick",
+       "kind": "other",
+       "min": 2,
+       "max": 2,
+       "element": null,
+       "chain": 1
+      },
+      {
+       "effect": "AddAllOpponentCritick",
+       "kind": "other",
+       "min": 2,
+       "max": 2,
+       "element": null,
+       "chain": 1
       }
      ]
     }
@@ -29963,7 +30059,7 @@
       "shadow"
      ],
      "precision": 100,
-     "critChance": 5,
+     "critChance": 15,
      "critMultiplier": 2,
      "duration": 0,
      "uses": 0,

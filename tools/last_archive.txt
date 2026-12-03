@@ -1,1 +1,1 @@
-archive/spamdex-1.30
+archive/spamdex-1.31

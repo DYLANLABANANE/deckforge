@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": "1.32",
+ "version": "1.33",
  "language": "fr",
- "generatedAt": "2026-12-02T19:40:05Z",
+ "generatedAt": "2026-12-16T17:39:42Z",
  "terms": "https://spamgame.com/conditions-donnees-cartes",
  "elements": [
   {
@@ -2098,7 +2098,7 @@
    "element": "fire",
    "rarity": "common",
    "spamton": 10,
-   "hp": 500,
+   "hp": 600,
    "resistances": {
     "fire": 10,
     "water": 10,
@@ -2262,14 +2262,14 @@
    "element": "water",
    "rarity": "common",
    "spamton": 10,
-   "hp": 500,
+   "hp": 600,
    "resistances": {
-    "fire": 5,
-    "water": 5,
-    "earth": 5,
-    "nature": 5,
-    "light": 5,
-    "shadow": 5
+    "fire": 10,
+    "water": 10,
+    "earth": 10,
+    "nature": 10,
+    "light": 10,
+    "shadow": 10
    },
    "artwork": {
     "file": "img/illustrations/1024/esprit_eau.dc059585.webp",
@@ -2426,14 +2426,14 @@
    "element": "nature",
    "rarity": "common",
    "spamton": 10,
-   "hp": 500,
+   "hp": 600,
    "resistances": {
-    "fire": 14,
-    "water": 16,
-    "earth": 15,
-    "nature": 14,
-    "light": 18,
-    "shadow": 20
+    "fire": 10,
+    "water": 10,
+    "earth": 10,
+    "nature": 10,
+    "light": 10,
+    "shadow": 10
    },
    "artwork": {
     "file": "img/illustrations/1024/esprit_nature.40fb9c03.webp",
@@ -2590,14 +2590,14 @@
    "element": "earth",
    "rarity": "common",
    "spamton": 10,
-   "hp": 500,
+   "hp": 600,
    "resistances": {
-    "fire": 8,
-    "water": 12,
-    "earth": 14,
-    "nature": 16,
-    "light": 24,
-    "shadow": 20
+    "fire": 10,
+    "water": 10,
+    "earth": 10,
+    "nature": 10,
+    "light": 10,
+    "shadow": 10
    },
    "artwork": {
     "file": "img/illustrations/1024/esprit_terre.821d5fd6.webp",
@@ -2754,14 +2754,14 @@
    "element": "shadow",
    "rarity": "common",
    "spamton": 10,
-   "hp": 500,
+   "hp": 600,
    "resistances": {
-    "fire": 5,
-    "water": 5,
-    "earth": 5,
-    "nature": 5,
-    "light": 5,
-    "shadow": 5
+    "fire": 10,
+    "water": 10,
+    "earth": 10,
+    "nature": 10,
+    "light": 10,
+    "shadow": 10
    },
    "artwork": {
     "file": "img/illustrations/1024/esprit_ombre.2206425d.webp",
@@ -2918,14 +2918,14 @@
    "element": "light",
    "rarity": "common",
    "spamton": 10,
-   "hp": 500,
+   "hp": 600,
    "resistances": {
-    "fire": 11,
-    "water": 9,
-    "earth": 7,
-    "nature": 5,
-    "light": 1,
-    "shadow": 3
+    "fire": 10,
+    "water": 10,
+    "earth": 10,
+    "nature": 10,
+    "light": 10,
+    "shadow": 10
    },
    "artwork": {
     "file": "img/illustrations/1024/esprit_lumiere.29b4f074.webp",
@@ -3314,13 +3314,13 @@
    ],
    "skills": [
     {
-     "id": "CoeurTerre_C",
+     "id": "CoeurTerre_R",
      "name": "Cœur de terre",
-     "effect": "Bonus Terre (+1) par tour de jeu",
-     "effectRich": "Bonus {icon:earth} {el:earth}Terre{/el} (+1) par tour de jeu",
-     "rarity": "common",
+     "effect": "Bonus Terre (+2) par tour de jeu",
+     "effectRich": "Bonus {icon:earth} {el:earth}Terre{/el} (+2) par tour de jeu",
+     "rarity": "rare",
      "element": "earth",
-     "value": 1,
+     "value": 2,
      "icon": "img/skills/tox_heart_earth.webp"
     }
    ],
@@ -3763,7 +3763,7 @@
    "name": "Artisan des Heures",
    "element": "light",
    "rarity": "common",
-   "spamton": 5,
+   "spamton": 10,
    "hp": 700,
    "resistances": {
     "fire": 5,
@@ -3983,12 +3983,12 @@
    "spamton": 10,
    "hp": 900,
    "resistances": {
-    "fire": 13,
-    "water": 13,
-    "earth": 7,
-    "nature": 7,
-    "light": 7,
-    "shadow": 7
+    "fire": 20,
+    "water": 20,
+    "earth": 10,
+    "nature": 10,
+    "light": 10,
+    "shadow": 10
    },
    "artwork": {
     "file": "img/illustrations/1024/amber.de9d327a.webp",
@@ -4005,8 +4005,8 @@
     {
      "id": "FeuHumide",
      "name": "Feu humide",
-     "effect": "Attaque 10 Feu\nAttaque 20 Eau\nBonus Eau (+4)",
-     "effectRich": "Attaque 10 {icon:fire} {el:fire}Feu{/el}\nAttaque 20 {icon:water} {el:water}Eau{/el}\nBonus {icon:water} {el:water}Eau{/el} (+4)",
+     "effect": "Attaque 10 Feu\nAttaque 20 Eau\nBonus Eau (+5)",
+     "effectRich": "Attaque 10 {icon:fire} {el:fire}Feu{/el}\nAttaque 20 {icon:water} {el:water}Eau{/el}\nBonus {icon:water} {el:water}Eau{/el} (+5)",
      "cooldown": 3,
      "elements": [
       "fire",
@@ -4038,8 +4038,8 @@
       {
        "effect": "AddAllPlayerAttack",
        "kind": "other",
-       "min": 4,
-       "max": 4,
+       "min": 5,
+       "max": 5,
        "element": "water",
        "chain": 0
       }
@@ -4048,8 +4048,8 @@
     {
      "id": "Eau brulante",
      "name": "Eau-brûlante",
-     "effect": "Attaque 10 Eau\nAttaque 20 Feu\nBonus Feu (+4)",
-     "effectRich": "Attaque 10 {icon:water} {el:water}Eau{/el}\nAttaque 20 {icon:fire} {el:fire}Feu{/el}\nBonus {icon:fire} {el:fire}Feu{/el} (+4)",
+     "effect": "Attaque 10 Eau\nAttaque 20 Feu\nBonus Feu (+5)",
+     "effectRich": "Attaque 10 {icon:water} {el:water}Eau{/el}\nAttaque 20 {icon:fire} {el:fire}Feu{/el}\nBonus {icon:fire} {el:fire}Feu{/el} (+5)",
      "cooldown": 3,
      "elements": [
       "water",
@@ -4081,8 +4081,8 @@
       {
        "effect": "AddAllPlayerAttack",
        "kind": "other",
-       "min": 4,
-       "max": 4,
+       "min": 5,
+       "max": 5,
        "element": "fire",
        "chain": 0
       }
@@ -4182,12 +4182,12 @@
    "spamton": 10,
    "hp": 900,
    "resistances": {
-    "fire": 13,
-    "water": 13,
-    "earth": 7,
-    "nature": 7,
-    "light": 7,
-    "shadow": 7
+    "fire": 20,
+    "water": 20,
+    "earth": 10,
+    "nature": 10,
+    "light": 10,
+    "shadow": 10
    },
    "artwork": {
     "file": "img/illustrations/1024/blaze.1a54fda2.webp",
@@ -4204,8 +4204,8 @@
     {
      "id": "FeuHumide",
      "name": "Feu humide",
-     "effect": "Attaque 10 Feu\nAttaque 20 Eau\nBonus Eau (+4)",
-     "effectRich": "Attaque 10 {icon:fire} {el:fire}Feu{/el}\nAttaque 20 {icon:water} {el:water}Eau{/el}\nBonus {icon:water} {el:water}Eau{/el} (+4)",
+     "effect": "Attaque 10 Feu\nAttaque 20 Eau\nBonus Eau (+5)",
+     "effectRich": "Attaque 10 {icon:fire} {el:fire}Feu{/el}\nAttaque 20 {icon:water} {el:water}Eau{/el}\nBonus {icon:water} {el:water}Eau{/el} (+5)",
      "cooldown": 3,
      "elements": [
       "fire",
@@ -4237,8 +4237,8 @@
       {
        "effect": "AddAllPlayerAttack",
        "kind": "other",
-       "min": 4,
-       "max": 4,
+       "min": 5,
+       "max": 5,
        "element": "water",
        "chain": 0
       }
@@ -4247,8 +4247,8 @@
     {
      "id": "Eau brulante",
      "name": "Eau-brûlante",
-     "effect": "Attaque 10 Eau\nAttaque 20 Feu\nBonus Feu (+4)",
-     "effectRich": "Attaque 10 {icon:water} {el:water}Eau{/el}\nAttaque 20 {icon:fire} {el:fire}Feu{/el}\nBonus {icon:fire} {el:fire}Feu{/el} (+4)",
+     "effect": "Attaque 10 Eau\nAttaque 20 Feu\nBonus Feu (+5)",
+     "effectRich": "Attaque 10 {icon:water} {el:water}Eau{/el}\nAttaque 20 {icon:fire} {el:fire}Feu{/el}\nBonus {icon:fire} {el:fire}Feu{/el} (+5)",
      "cooldown": 3,
      "elements": [
       "water",
@@ -4280,8 +4280,8 @@
       {
        "effect": "AddAllPlayerAttack",
        "kind": "other",
-       "min": 4,
-       "max": 4,
+       "min": 5,
+       "max": 5,
        "element": "fire",
        "chain": 0
       }
@@ -5707,14 +5707,14 @@
    "name": "Léo",
    "element": "light",
    "rarity": "rare",
-   "spamton": 6,
+   "spamton": 9,
    "hp": 800,
    "resistances": {
     "fire": 5,
     "water": 5,
     "earth": 5,
-    "nature": 5,
-    "light": 5,
+    "nature": 15,
+    "light": 15,
     "shadow": -25
    },
    "artwork": {
@@ -8037,12 +8037,12 @@
    "spamton": 7,
    "hp": 1000,
    "resistances": {
-    "fire": 10,
-    "water": 10,
-    "earth": 10,
-    "nature": 10,
-    "light": 10,
-    "shadow": 10
+    "fire": 20,
+    "water": 20,
+    "earth": 20,
+    "nature": 20,
+    "light": 20,
+    "shadow": 20
    },
    "artwork": {
     "file": "img/illustrations/1024/le_transporteur_sauvage.a0ac1ef8.webp",
@@ -8174,7 +8174,7 @@
    "element": "earth",
    "rarity": "common",
    "spamton": 7,
-   "hp": 600,
+   "hp": 700,
    "resistances": {
     "fire": 10,
     "water": 10,
@@ -8964,15 +8964,15 @@
    "name": "Logidrake, l'Ignatius",
    "element": "fire",
    "rarity": "rare",
-   "spamton": 6,
+   "spamton": 8,
    "hp": 500,
    "resistances": {
-    "fire": 0,
+    "fire": 15,
     "water": 0,
     "earth": 0,
     "nature": 0,
     "light": 0,
-    "shadow": 0
+    "shadow": 15
    },
    "artwork": {
     "file": "img/illustrations/1024/logidrake_lignatus.b19b98d6.webp",
@@ -10281,7 +10281,7 @@
    "element": "earth",
    "rarity": "epic",
    "spamton": 6,
-   "hp": 500,
+   "hp": 600,
    "resistances": {
     "fire": 9,
     "water": 7,
@@ -12275,8 +12275,8 @@
    "name": "Murmures du Corail Noir",
    "element": "water",
    "rarity": "common",
-   "spamton": 2,
-   "hp": 400,
+   "spamton": 4,
+   "hp": 450,
    "resistances": {
     "fire": 10,
     "water": 5,
@@ -13271,7 +13271,7 @@
    "element": "fire",
    "rarity": "common",
    "spamton": 3,
-   "hp": 1000,
+   "hp": 800,
    "resistances": {
     "fire": 10,
     "water": -10,
@@ -13295,8 +13295,8 @@
     {
      "id": "Explosion",
      "name": "Explosion",
-     "effect": "[Coût 100 PV]\nAttaque 10 Feu\nAprès utilisation, les dégâts de base de cette attaque augmentent de (+10)",
-     "effectRich": "[{kw:cost}Coût{/kw} 100 PV]\nAttaque 10 {icon:fire} {el:fire}Feu{/el}\nAprès utilisation, les dégâts de base de cette attaque augmentent de (+10)",
+     "effect": "[Coût 80 PV]\nAttaque 10 Feu\nAprès utilisation, les dégâts de base de cette attaque augmentent de (+10)",
+     "effectRich": "[{kw:cost}Coût{/kw} 80 PV]\nAttaque 10 {icon:fire} {el:fire}Feu{/el}\nAprès utilisation, les dégâts de base de cette attaque augmentent de (+10)",
      "cooldown": 1,
      "elements": [
       "fire"
@@ -16171,13 +16171,13 @@
    "name": "Sbire des Flammes",
    "element": "fire",
    "rarity": "common",
-   "spamton": 9,
+   "spamton": 11,
    "hp": 800,
    "resistances": {
-    "fire": 5,
+    "fire": 15,
     "water": 5,
-    "earth": 5,
-    "nature": 5,
+    "earth": 15,
+    "nature": 15,
     "light": 5,
     "shadow": 5
    },
@@ -18039,11 +18039,11 @@
    "element": "light",
    "rarity": "common",
    "spamton": 8,
-   "hp": 800,
+   "hp": 900,
    "resistances": {
     "fire": 5,
     "water": 5,
-    "earth": 5,
+    "earth": 15,
     "nature": 5,
     "light": 15,
     "shadow": 15
@@ -20182,8 +20182,8 @@
     {
      "id": "Hurle frappe",
      "name": "Hurle frappe",
-     "effect": "Choix\nAttaque [35 à 75] Nature\nGel\n---------- ou ----------\nAttaque [45 à 65] Terre\nGel",
-     "effectRich": "{kw:choice}Choix{/kw}\nAttaque [35 à 75] {icon:nature} {el:nature}Nature{/el}\nGel\n---------- ou ----------\nAttaque [45 à 65] {icon:earth} {el:earth}Terre{/el}\nGel",
+     "effect": "Choix\nAttaque [40 à 80] Nature\nGel\n---------- ou ----------\nAttaque [50 à 70] Terre\nGel",
+     "effectRich": "{kw:choice}Choix{/kw}\nAttaque [40 à 80] {icon:nature} {el:nature}Nature{/el}\nGel\n---------- ou ----------\nAttaque [50 à 70] {icon:earth} {el:earth}Terre{/el}\nGel",
      "cooldown": 3,
      "elements": [
       "nature",
@@ -20207,16 +20207,16 @@
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 35,
-       "max": 75,
+       "min": 40,
+       "max": 80,
        "element": "nature",
        "chain": 1
       },
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 45,
-       "max": 65,
+       "min": 50,
+       "max": 70,
        "element": "earth",
        "chain": 2
       }
@@ -20732,8 +20732,8 @@
     {
      "id": "Barrière Florale",
      "name": "Barrière Florale",
-     "effect": "Applique Provocation au lanceur\nDiminue les PV et les PV max du lanceur de (200)",
-     "effectRich": "Applique {kw:tox.Taunt}Provocation{/kw} au lanceur\nDiminue les PV et les PV max du lanceur de (200)",
+     "effect": "Applique Provocation au lanceur\nDiminue les PV et les PV max du lanceur de (125)",
+     "effectRich": "Applique {kw:tox.Taunt}Provocation{/kw} au lanceur\nDiminue les PV et les PV max du lanceur de (125)",
      "cooldown": 1,
      "elements": [
       "light"
@@ -20756,8 +20756,8 @@
       {
        "effect": "AddCardHPMax",
        "kind": "other",
-       "min": -200,
-       "max": -200,
+       "min": -125,
+       "max": -125,
        "element": null,
        "chain": 0
       },
@@ -21119,7 +21119,7 @@
    "element": "nature",
    "rarity": "common",
    "spamton": 9,
-   "hp": 550,
+   "hp": 650,
    "resistances": {
     "fire": 20,
     "water": 20,
@@ -21260,7 +21260,18 @@
      ]
     }
    ],
-   "skills": [],
+   "skills": [
+    {
+     "id": "Life Steal_C",
+     "name": "Vampirisme",
+     "effect": "Régénère 25% des dégâts infligés à la cible",
+     "effectRich": "Régénère 25% des dégâts infligés à la cible",
+     "rarity": "common",
+     "element": null,
+     "value": 25,
+     "icon": "img/skills/tox_vampirism.webp"
+    }
+   ],
    "talents": [
     {
      "slot": 1,
@@ -22584,7 +22595,7 @@
       "nature"
      ],
      "precision": 100,
-     "critChance": 1,
+     "critChance": 15,
      "critMultiplier": 2,
      "duration": 0,
      "uses": 0,
@@ -22919,13 +22930,13 @@
    ],
    "skills": [
     {
-     "id": "Poison_C",
+     "id": "Poison_R",
      "name": "Poison",
-     "effect": "Inflige des dégâts égaux à 1% des PV max de la cible au début de chacun de ses tours, pendant 3 tours.",
-     "effectRich": "Inflige des dégâts égaux à 1% des PV max de la cible au début de chacun de ses tours, pendant 3 tours.",
-     "rarity": "common",
+     "effect": "Inflige des dégâts égaux à 3% des PV max de la cible au début de chacun de ses tours, pendant 3 tours.",
+     "effectRich": "Inflige des dégâts égaux à 3% des PV max de la cible au début de chacun de ses tours, pendant 3 tours.",
+     "rarity": "rare",
      "element": null,
-     "value": 1,
+     "value": 3,
      "icon": "img/skills/tox_poison.webp"
     },
     {
@@ -22961,18 +22972,18 @@
     },
     {
      "slot": 2,
-     "id": "Evolution",
-     "name": "Évolution",
-     "effect": "Si possible, les passifs d'origine de cette carte changent de rareté selon ses PV : plus ses PV sont bas, plus ils sont rares.\nPaliers à 75 %, 50 % et 25 % des PV.",
-     "effectRich": "Si possible, les passifs d'origine de cette carte changent de rareté selon ses PV : plus ses PV sont bas, plus ils sont rares.\nPaliers à 75 %, 50 % et 25 % des PV.",
+     "id": "Dette",
+     "name": "Dette",
+     "effect": "L'adversaire commence la partie avec une dette de (-20) Spamton.",
+     "effectRich": "L'adversaire commence la partie avec une dette de (-20) {kw:spamton}Spamton{/kw}.",
      "elements": [],
      "grantsSkill": null,
      "actions": [
       {
-       "effect": "EffectEvolution",
+       "effect": "SetSpamton",
        "kind": "other",
-       "min": 100,
-       "max": 100,
+       "min": -20,
+       "max": -20,
        "element": null,
        "chain": 0
       }
@@ -25147,8 +25158,8 @@
    "name": "Godlur",
    "element": "earth",
    "rarity": "common",
-   "spamton": 7,
-   "hp": 850,
+   "spamton": 4,
+   "hp": 800,
    "resistances": {
     "fire": -20,
     "water": -20,
@@ -25909,8 +25920,8 @@
     {
      "id": "Frappe nageoire",
      "name": "Frappe nageoire",
-     "effect": "Attaque 5 Feu 5 Eau\nBonus Feu [-2 à +5]\nBonus Eau [-2 à +5]\nEcho (50%)",
-     "effectRich": "Attaque 5 {icon:fire} {el:fire}Feu{/el} 5 {icon:water} {el:water}Eau{/el}\nBonus {icon:fire} {el:fire}Feu{/el} [-2 à +5]\nBonus {icon:water} {el:water}Eau{/el} [-2 à +5]\n{kw:echo}Echo{/kw} (50%)",
+     "effect": "Attaque 10 Feu 10 Eau\nBonus Feu [-2 à +5]\nBonus Eau [-2 à +5]\nEcho (50%)",
+     "effectRich": "Attaque 10 {icon:fire} {el:fire}Feu{/el} 10 {icon:water} {el:water}Eau{/el}\nBonus {icon:fire} {el:fire}Feu{/el} [-2 à +5]\nBonus {icon:water} {el:water}Eau{/el} [-2 à +5]\n{kw:echo}Echo{/kw} (50%)",
      "cooldown": 2,
      "elements": [
       "fire",
@@ -25926,16 +25937,16 @@
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 5,
-       "max": 5,
+       "min": 10,
+       "max": 10,
        "element": "fire",
        "chain": 0
       },
       {
        "effect": "damage",
        "kind": "damage",
-       "min": 5,
-       "max": 5,
+       "min": 10,
+       "max": 10,
        "element": "water",
        "chain": 0
       },
@@ -27273,8 +27284,8 @@
     {
      "id": "Barrière Florale",
      "name": "Barrière Florale",
-     "effect": "Applique Provocation au lanceur\nDiminue les PV et les PV max du lanceur de (200)",
-     "effectRich": "Applique {kw:tox.Taunt}Provocation{/kw} au lanceur\nDiminue les PV et les PV max du lanceur de (200)",
+     "effect": "Applique Provocation au lanceur\nDiminue les PV et les PV max du lanceur de (125)",
+     "effectRich": "Applique {kw:tox.Taunt}Provocation{/kw} au lanceur\nDiminue les PV et les PV max du lanceur de (125)",
      "cooldown": 1,
      "elements": [
       "light"
@@ -27297,8 +27308,8 @@
       {
        "effect": "AddCardHPMax",
        "kind": "other",
-       "min": -200,
-       "max": -200,
+       "min": -125,
+       "max": -125,
        "element": null,
        "chain": 0
       },
@@ -27470,48 +27481,14 @@
    },
    "abilities": [
     {
-     "id": "Amitie",
-     "name": "Amitié",
-     "effect": "Bonus Terre (+12)\nBonus Nature (+12)",
-     "effectRich": "Bonus {icon:earth} {el:earth}Terre{/el} (+12)\nBonus {icon:nature} {el:nature}Nature{/el} (+12)",
+     "id": "Amour et Amitie",
+     "name": "Amour et Amitié",
+     "effect": "Augmente les PV et les PV max de la carte ciblée de (+250)\nBonus Terre (+12)\nBonus Nature (+12)",
+     "effectRich": "Augmente les PV et les PV max de la carte ciblée de (+250)\nBonus {icon:earth} {el:earth}Terre{/el} (+12)\nBonus {icon:nature} {el:nature}Nature{/el} (+12)",
      "cooldown": 8,
      "elements": [
       "nature",
       "earth"
-     ],
-     "precision": 100,
-     "critChance": 0,
-     "critMultiplier": 2,
-     "duration": 0,
-     "uses": 0,
-     "cooldownResetChance": 0,
-     "actions": [
-      {
-       "effect": "AddAllPlayerAttack",
-       "kind": "other",
-       "min": 12,
-       "max": 12,
-       "element": "earth",
-       "chain": 0
-      },
-      {
-       "effect": "AddAllPlayerAttack",
-       "kind": "other",
-       "min": 12,
-       "max": 12,
-       "element": "nature",
-       "chain": 0
-      }
-     ]
-    },
-    {
-     "id": "Amour",
-     "name": "Amour",
-     "effect": "Augmente les PV et les PV max de la carte ciblée de (+250)",
-     "effectRich": "Augmente les PV et les PV max de la carte ciblée de (+250)",
-     "cooldown": 8,
-     "elements": [
-      "nature"
      ],
      "precision": 100,
      "critChance": 0,
@@ -27526,6 +27503,22 @@
        "min": 250,
        "max": 250,
        "element": null,
+       "chain": 0
+      },
+      {
+       "effect": "AddAllPlayerAttack",
+       "kind": "other",
+       "min": 12,
+       "max": 12,
+       "element": "earth",
+       "chain": 0
+      },
+      {
+       "effect": "AddAllPlayerAttack",
+       "kind": "other",
+       "min": 12,
+       "max": 12,
+       "element": "nature",
        "chain": 0
       }
      ]
@@ -27565,15 +27558,15 @@
     },
     {
      "slot": 2,
-     "id": "Paradoxe",
-     "name": "Paradoxe",
-     "effect": "Les résistances de cette carte sont inversées : les positives deviennent négatives, et inversement.",
-     "effectRich": "Les {kw:resistance}résistances{/kw} de cette carte sont inversées : les positives deviennent négatives, et inversement.",
+     "id": "Souffle-8",
+     "name": "Souffle-8",
+     "effect": "Récupère l'attaque Souffle élémentaire au début du tour 8",
+     "effectRich": "Récupère l'attaque {kw:ability.Souffle elementaire}Souffle élémentaire{/kw} au début du tour 8",
      "elements": [],
      "grantsSkill": null,
      "actions": [
       {
-       "effect": "AddSParadoxe",
+       "effect": "ReplaceLastByElementalBreath",
        "kind": "other",
        "min": 0,
        "max": 0,
